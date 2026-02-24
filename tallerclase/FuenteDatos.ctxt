@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=FuenteDatos
+comment1.params=tipo\ conexion
+comment1.target=FuenteDatos(java.lang.String,\ java.lang.String)
+comment2.params=
+comment2.target=java.util.List\ obtenerDatos()
+numComments=3

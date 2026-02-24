@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=HistorialReporte
+comment1.params=usuario\ tipo
+comment1.target=HistorialReporte(Usuario,\ java.lang.String)
+comment2.params=
+comment2.target=void\ registrar()
+numComments=3

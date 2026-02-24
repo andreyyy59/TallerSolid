@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=Rol
+comment1.params=id\ nombre
+comment1.target=Rol(int,\ java.lang.String)
+comment2.params=permiso
+comment2.target=void\ agregarPermiso(Permiso)
+comment3.params=
+comment3.target=java.util.List\ getPermisos()
+comment4.params=
+comment4.target=java.lang.String\ getNombre()
+comment5.params=
+comment5.target=java.lang.String\ toString()
+numComments=6

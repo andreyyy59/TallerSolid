@@ -1,3 +1,7 @@
+/**
+ * SRP:
+ * Solo representa un permiso del sistema.
+ */
 public class Permiso {
 
     private int id;
@@ -10,24 +14,20 @@ public class Permiso {
         this.descripcion = descripcion;
     }
 
-    public int getId() {
-        return id;
-    }
-
     public String getNombre() {
         return nombre;
     }
 
-    public String getDescripcion() {
-        return descripcion;
+    @Override
+    public boolean equals(Object obj) {
+        if (this == obj) return true;
+        if (!(obj instanceof Permiso)) return false;
+        Permiso other = (Permiso) obj;
+        return this.nombre.equals(other.nombre);
     }
 
     @Override
-    public String toString() {
-        return "Permiso{" +
-                "id=" + id +
-                ", nombre='" + nombre + '\'' +
-                ", descripcion='" + descripcion + '\'' +
-                '}';
+    public int hashCode() {
+        return nombre.hashCode();
     }
 }

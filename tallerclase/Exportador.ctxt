@@ -1,5 +1,6 @@
 #BlueJ class context
 comment0.target=Exportador
+comment0.text=\r\n\ PATR\u00D3N\ STRATEGY\r\n\ \r\n\ OCP\:\r\n\ Se\ pueden\ agregar\ nuevos\ formatos\ sin\ modificar\ Reporte.\r\n
 comment1.params=datos
 comment1.target=void\ exportar(java.util.List)
 numComments=2

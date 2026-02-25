@@ -1,13 +1,12 @@
 #BlueJ class context
 comment0.target=Permiso
+comment0.text=\r\n\ SRP\:\r\n\ Solo\ representa\ un\ permiso\ del\ sistema.\r\n
 comment1.params=id\ nombre\ descripcion
 comment1.target=Permiso(int,\ java.lang.String,\ java.lang.String)
 comment2.params=
-comment2.target=int\ getId()
-comment3.params=
-comment3.target=java.lang.String\ getNombre()
+comment2.target=java.lang.String\ getNombre()
+comment3.params=obj
+comment3.target=boolean\ equals(java.lang.Object)
 comment4.params=
-comment4.target=java.lang.String\ getDescripcion()
-comment5.params=
-comment5.target=java.lang.String\ toString()
-numComments=6
+comment4.target=int\ hashCode()
+numComments=5

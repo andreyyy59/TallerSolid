@@ -1,9 +1,6 @@
 #BlueJ class context
 comment0.target=GenerarReporte
-comment1.params=
-comment1.target=GenerarReporte()
-comment1.text=\r\n\ Constructor\ for\ objects\ of\ class\ GenerarReporte\r\n
-comment2.params=y
-comment2.target=int\ sampleMethod(int)
-comment2.text=\r\n\ An\ example\ of\ a\ method\ -\ replace\ this\ comment\ with\ your\ own\r\n\ \r\n\ @param\ \ y\ \ \ a\ sample\ parameter\ for\ a\ method\r\n\ @return\ \ \ \ \ the\ sum\ of\ x\ and\ y\ \r\n
-numComments=3
+comment0.text=\r\n\ SRP\:\r\n\ Solo\ genera\ el\ reporte.\r\n\ \r\n\ DIP\:\r\n\ Depende\ de\ FuenteDatos\ (abstracci\u00F3n).\r\n
+comment1.params=fuente\ filtros
+comment1.target=java.util.List\ generar(FuenteDatos,\ java.util.List)
+numComments=2

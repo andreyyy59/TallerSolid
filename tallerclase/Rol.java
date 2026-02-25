@@ -1,36 +1,38 @@
-import java.util.ArrayList;
-import java.util.List;
+import java.util.*;
 
+/**
+ * SRP:
+ * Administra permisos.
+ * 
+ * OCP:
+ * Se pueden agregar nuevos permisos sin modificar la clase.
+ */
 public class Rol {
 
     private int id;
     private String nombre;
-    private List<Permiso> permisos;
+    private Set<Permiso> permisos;
 
     public Rol(int id, String nombre) {
         this.id = id;
         this.nombre = nombre;
-        this.permisos = new ArrayList<>();
+        this.permisos = new HashSet<>();
     }
 
     public void agregarPermiso(Permiso permiso) {
         permisos.add(permiso);
     }
 
-    public List<Permiso> getPermisos() {
-        return permisos;
+    public void eliminarPermiso(Permiso permiso) {
+        permisos.remove(permiso);
     }
 
-    public String getNombre() {
-        return nombre;
-    }
-
-    @Override
-    public String toString() {
-        return "Rol{" +
-                "id=" + id +
-                ", nombre='" + nombre + '\'' +
-                ", permisos=" + permisos +
-                '}';
+    public boolean tienePermiso(String nombrePermiso) {
+        for (Permiso p : permisos) {
+            if (p.getNombre().equals(nombrePermiso)) {
+                return true;
+            }
+        }
+        return false;
     }
 }

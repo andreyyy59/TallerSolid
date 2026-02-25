@@ -1,13 +1,12 @@
 #BlueJ class context
 comment0.target=Rol
+comment0.text=\r\n\ SRP\:\r\n\ Administra\ permisos.\r\n\ \r\n\ OCP\:\r\n\ Se\ pueden\ agregar\ nuevos\ permisos\ sin\ modificar\ la\ clase.\r\n
 comment1.params=id\ nombre
 comment1.target=Rol(int,\ java.lang.String)
 comment2.params=permiso
 comment2.target=void\ agregarPermiso(Permiso)
-comment3.params=
-comment3.target=java.util.List\ getPermisos()
-comment4.params=
-comment4.target=java.lang.String\ getNombre()
-comment5.params=
-comment5.target=java.lang.String\ toString()
-numComments=6
+comment3.params=permiso
+comment3.target=void\ eliminarPermiso(Permiso)
+comment4.params=nombrePermiso
+comment4.target=boolean\ tienePermiso(java.lang.String)
+numComments=5

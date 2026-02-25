@@ -1,4 +1,12 @@
-class Usuario {
+/**
+ * SRP:
+ * Representa un usuario.
+ * 
+ * DIP:
+ * Depende de Rol y no gestiona permisos directamente.
+ */
+public class Usuario {
+
     private int id;
     private String nombre;
     private String email;
@@ -11,8 +19,8 @@ class Usuario {
         this.rol = rol;
     }
 
-    public Rol getRol() {
-        return rol;
+    public boolean puede(String permiso) {
+        return rol.tienePermiso(permiso);
     }
 
     public String getNombre() {

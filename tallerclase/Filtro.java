@@ -1,4 +1,9 @@
-class Filtro {
+/**
+ * SRP:
+ * Representa un criterio de filtrado.
+ */
+public class Filtro {
+
     private String campo;
     private String operador;
     private String valor;
@@ -9,7 +14,11 @@ class Filtro {
         this.valor = valor;
     }
 
-    public void aplicar() {
-        System.out.println("Aplicando filtro: " + campo + " " + operador + " " + valor);
+    public boolean validar() {
+        return campo != null && operador != null && valor != null;
+    }
+
+    public String describir() {
+        return campo + " " + operador + " " + valor;
     }
 }

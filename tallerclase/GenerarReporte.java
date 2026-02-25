@@ -1,26 +1,28 @@
-public class GenerarReporte extends Reporte
-{
-    // instance variables - replace the example below with your own
-    private int x;
+import java.util.*;
 
-    /**
-     * Constructor for objects of class GenerarReporte
-     */
-    public GenerarReporte()
-    {
-        // initialise instance variables
-        x = 0;
-    }
+/**
+ * SRP:
+ * Solo genera el reporte.
+ * 
+ * DIP:
+ * Depende de FuenteDatos (abstracción).
+ */
+public class GenerarReporte {
 
-    /**
-     * An example of a method - replace this comment with your own
-     * 
-     * @param  y   a sample parameter for a method
-     * @return     the sum of x and y 
-     */
-    public int sampleMethod(int y)
-    {
-        // put your code here
-        return x + y;
+    public List<String> generar(FuenteDatos fuente, List<Filtro> filtros) {
+
+        fuente.conectar();
+
+        for (Filtro f : filtros) {
+            if (f.validar()) {
+                System.out.println("Aplicando filtro: " + f.describir());
+            }
+        }
+
+        List<String> datos = fuente.obtenerDatos();
+
+        fuente.desconectar();
+
+        return datos;
     }
 }

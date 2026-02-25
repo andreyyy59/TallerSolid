@@ -1,35 +1,45 @@
-import java.util.Date;
-import java.util.List;
+import java.util.*;
 
+/**
+ * SRP:
+ * Orquesta generación y exportación.
+ * 
+ * DIP:
+ * Depende de Exportador (abstracción).
+ * 
+ * STRATEGY:
+ * Permite cambiar el tipo de exportación dinámicamente.
+ */
 public class Reporte {
 
-    private int id;
-    private String nombre;
-    private Date fechaCreacion;
-    private GeneradorReporte generador;
- 
-    public Reporte(int id, String nombre) {
-        this.id = id;
-        this.nombre = nombre;
-        this.fechaCreacion = new Date();
-        this.generador = new GeneradorReporte();
+    private GenerarReporte generador;
+    private Exportador exportador;
+
+    public Reporte() {
+        this.generador = new GenerarReporte();
+    }
+
+    public void setExportador(Exportador exportador) {
+        this.exportador = exportador;
     }
 
     public void generarYExportar(Usuario usuario,
                                  FuenteDatos fuente,
-                                 List<Filtro> filtros,
-                                 Exportador exportador,
-                                 String tipo) {
+                                 List<Filtro> filtros) {
 
-        if (!usuario.getRol().tienePermiso("EXPORTAR_REPORTE")) {
-            System.out.println("No tiene permiso.");
+        if (!usuario.puede("EXPORTAR_REPORTE")) {
+            System.out.println("No tiene permisos.");
             return;
         }
 
-        List<String> datos = generador.generarReporte(fuente, filtros);
+        List<String> datos = generador.generar(fuente, filtros);
+
         exportador.exportar(datos);
 
-        HistorialReporte historial = new HistorialReporte(usuario, tipo);
+        HistorialReporte historial =
+                new HistorialReporte(usuario,
+                        exportador.getClass().getSimpleName());
+
         historial.registrar();
     }
 }

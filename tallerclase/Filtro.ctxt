@@ -1,7 +1,10 @@
 #BlueJ class context
 comment0.target=Filtro
+comment0.text=\r\n\ SRP\:\r\n\ Representa\ un\ criterio\ de\ filtrado.\r\n
 comment1.params=campo\ operador\ valor
 comment1.target=Filtro(java.lang.String,\ java.lang.String,\ java.lang.String)
 comment2.params=
-comment2.target=void\ aplicar()
-numComments=3
+comment2.target=boolean\ validar()
+comment3.params=
+comment3.target=java.lang.String\ describir()
+numComments=4

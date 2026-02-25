@@ -1,7 +1,10 @@
 #BlueJ class context
 comment0.target=FuenteDatos
-comment1.params=tipo\ conexion
-comment1.target=FuenteDatos(java.lang.String,\ java.lang.String)
+comment0.text=\r\n\ OCP\ +\ LSP\:\r\n\ Se\ pueden\ crear\ nuevas\ fuentes\ sin\ modificar\ el\ sistema.\r\n
+comment1.params=
+comment1.target=void\ conectar()
 comment2.params=
-comment2.target=java.util.List\ obtenerDatos()
-numComments=3
+comment2.target=void\ desconectar()
+comment3.params=
+comment3.target=java.util.List\ obtenerDatos()
+numComments=4

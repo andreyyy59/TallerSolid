@@ -1,5 +1,9 @@
 import java.util.Date;
 
+/**
+ * SRP:
+ * Registra el historial de exportaciones.
+ */
 public class HistorialReporte {
 
     private Date fecha;
@@ -13,8 +17,8 @@ public class HistorialReporte {
     }
 
     public void registrar() {
-        System.out.println("Reporte exportado por " + usuario.getNombre() +
-                " en formato " + tipo +
-                " el " + fecha);
+        System.out.println("Reporte exportado por " + usuario.getNombre()
+                + " en formato " + tipo
+                + " el " + fecha);
     }
 }

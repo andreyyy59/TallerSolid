@@ -1,17 +1,18 @@
 import java.util.List;
-import java.util.Arrays;
 
-class FuenteDatos {
-    private String tipo;
-    private String conexion;
+/**
+ * OCP + LSP:
+ * Se pueden crear nuevas fuentes sin modificar el sistema.
+ */
+public abstract class FuenteDatos {
 
-    public FuenteDatos(String tipo, String conexion) {
-        this.tipo = tipo;
-        this.conexion = conexion;
+    public void conectar() {
+        System.out.println("Conectando...");
     }
 
-    public List<String> obtenerDatos() {
-        System.out.println("Obteniendo datos desde " + tipo);
-        return Arrays.asList("Dato1", "Dato2", "Dato3");
+    public void desconectar() {
+        System.out.println("Desconectando...");
     }
+
+    public abstract List<String> obtenerDatos();
 }

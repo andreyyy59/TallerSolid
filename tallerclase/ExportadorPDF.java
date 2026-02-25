@@ -1,5 +1,8 @@
 import java.util.List;
 
+/**
+ * Implementación concreta del Strategy.
+ */
 public class ExportadorPDF extends Exportador {
 
     @Override

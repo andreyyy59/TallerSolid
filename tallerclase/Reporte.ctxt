@@ -1,9 +1,10 @@
 #BlueJ class context
 comment0.target=Reporte
+comment0.text=\r\n\ SRP\:\r\n\ Orquesta\ generaci\u00F3n\ y\ exportaci\u00F3n.\r\n\ \r\n\ DIP\:\r\n\ Depende\ de\ Exportador\ (abstracci\u00F3n).\r\n\ \r\n\ STRATEGY\:\r\n\ Permite\ cambiar\ el\ tipo\ de\ exportaci\u00F3n\ din\u00E1micamente.\r\n
 comment1.params=
 comment1.target=Reporte()
-comment1.text=\r\n\ Constructor\ for\ objects\ of\ class\ Reporte\r\n
-comment2.params=y
-comment2.target=int\ sampleMethod(int)
-comment2.text=\r\n\ An\ example\ of\ a\ method\ -\ replace\ this\ comment\ with\ your\ own\r\n\ \r\n\ @param\ \ y\ \ \ a\ sample\ parameter\ for\ a\ method\r\n\ @return\ \ \ \ \ the\ sum\ of\ x\ and\ y\ \r\n
-numComments=3
+comment2.params=exportador
+comment2.target=void\ setExportador(Exportador)
+comment3.params=usuario\ fuente\ filtros
+comment3.target=void\ generarYExportar(Usuario,\ FuenteDatos,\ java.util.List)
+numComments=4
